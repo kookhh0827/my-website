@@ -29,4 +29,5 @@ export function ThemeProvider({ children }) {
   );
 }
 
+// eslint-disable-next-line react-refresh/only-export-components -- hook is colocated with its provider
 export const useTheme = () => useContext(ThemeContext);
