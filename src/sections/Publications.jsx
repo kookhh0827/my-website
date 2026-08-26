@@ -1,4 +1,4 @@
-import { FileText, Github, ExternalLink } from 'lucide-react';
+import { FileText, Github, ExternalLink, Database } from 'lucide-react';
 import SectionTitle from '../components/SectionTitle';
 import Card from '../components/Card';
 import Badge from '../components/Badge';
@@ -8,6 +8,7 @@ import { resumeData } from '../data/resumeData';
 const LINK_META = {
   arxiv: { label: 'arXiv', icon: ExternalLink },
   code: { label: 'Code', icon: Github },
+  data: { label: 'Data', icon: Database },
 };
 
 function PubLink({ type, href, darkMode }) {

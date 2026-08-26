@@ -77,7 +77,11 @@ export const resumeData = {
       venue: "EMNLP 2026",
       year: 2026,
       status: "accepted",
-      links: {}
+      links: {
+        arxiv: "https://arxiv.org/abs/2608.24024",
+        code: "https://github.com/kookhh0827/copy-inflation-search-agents",
+        data: "https://huggingface.co/datasets/kookhh0827/copy-inflation-search-agents"
+      }
     },
     {
       title: "Speculative Coupled Decoding for Training-Free Lossless Acceleration of Autoregressive Visual Generation",
